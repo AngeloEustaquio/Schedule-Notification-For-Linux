@@ -18,6 +18,11 @@ sudo apt install python3 python3-tk libnotify-bin pulseaudio-utils
 ```
 python3 -c "import tkinter, sqlite3, fcntl; print('All modules available!')"
 ```
+## Give access to execute
+```
+chmod +x ./install.sh
+./install.sh
+```
 ## Format
 ```
 - title
